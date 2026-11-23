@@ -61,7 +61,7 @@ carionEndtoEndObjectDetection2020:
     - Zagoruyko, Sergey
 chengFloWDatasetBenchmark2021:
   type: article
-  title: 'FloW: A Dataset and Benchmark for Floating Waste Detection in Inland Waters'
+  title: "FloW: A Dataset and Benchmark for Floating Waste Detection in Inland Waters"
   language: en
   page-range: 10933-10942
   url:
@@ -90,7 +90,7 @@ chengFloWDatasetBenchmark2021:
     - Bengio, Yoshua
 chenSSDMSNImprovedMultiScale2019:
   type: article
-  title: 'SSD-MSN: An Improved Multi-Scale Object Detection Network Based on SSD'
+  title: "SSD-MSN: An Improved Multi-Scale Object Detection Network Based on SSD"
   volume: 7
   page-range: 80622-80632
   url:
@@ -153,7 +153,7 @@ cottomLocaltoglobalEmissionsInventory2024:
     - Velis, Costas A.
 directorate-generalModellingMicroplasticfreeBlack2022:
   type: web
-  title: 'Modelling a microplastic-free Black Sea: strategies to lower waste from feeder rivers'
+  title: "Modelling a microplastic-free Black Sea: strategies to lower waste from feeder rivers"
   language: en
   url:
     value: https://environment.ec.europa.eu/news/modelling-microplastic-free-black-sea-strategies-lower-waste-feeder-rivers-2022-11-16_en
@@ -225,7 +225,7 @@ fastapiTyper2026:
     version: 0.27.2
 fengTOODTaskalignedOnestage2021:
   type: article
-  title: 'TOOD: Task-aligned One-stage Object Detection'
+  title: "TOOD: Task-aligned One-stage Object Detection"
   url:
     value: http://arxiv.org/abs/2108.07755v3
     date: 2026-03-13
@@ -262,7 +262,7 @@ geyerProductionUseFate2017:
     - Law, Kara Lavender
 gillEdgeCompletesCloud2018:
   type: article
-  title: 'The Edge Completes the Cloud: A Gartner Trend Insight Report'
+  title: "The Edge Completes the Cloud: A Gartner Trend Insight Report"
   language: en
   issue: G00360847
   url: https://emt.gartnerweb.com/ngw/globalassets/en/doc/documents/3889058-the-edge-completes-the-cloud-a-gartner-trend-insight-report.pdf
@@ -350,7 +350,7 @@ gonzalez-fernandezFloatingMacrolitterLeaked2021:
     - Tourgeli, Myrto
 grigorovskiyVprovadzhennyaSistemiReciklingu2026:
   type: report
-  title: 'Впровадження системи рециклінгу та повторного використання відходів від руйнувань в Україні: підсумковий звіт за результатами та рекомендаціями попереднього техніко-економічного дослідження'
+  title: "Впровадження системи рециклінгу та повторного використання відходів від руйнувань в Україні: підсумковий звіт за результатами та рекомендаціями попереднього техніко-економічного дослідження"
   language: uk
   page-range: 33
   url:
@@ -367,7 +367,7 @@ grigorovskiyVprovadzhennyaSistemiReciklingu2026:
     - Червяков, Юрій
 habashRecentRealTimeAerial2025:
   type: article
-  title: 'Recent Real-Time Aerial Object Detection Approaches, Performance, Optimization, and Efficient Design Trends for Onboard Performance: A Survey'
+  title: "Recent Real-Time Aerial Object Detection Approaches, Performance, Optimization, and Efficient Design Trends for Onboard Performance: A Survey"
   volume: 25
   issue: 24
   page-range: 7563
@@ -381,7 +381,7 @@ habashRecentRealTimeAerial2025:
   serial-number:
     doi: 10.3390/s25247563
     issn: 1424-8220
-    pmid: '41471559'
+    pmid: "41471559"
     pmcid: PMC12736610
   author:
     - Habash, Nadin
@@ -389,7 +389,7 @@ habashRecentRealTimeAerial2025:
     - Zhou, Tao
 hatamzadehkhanghahiUnifiedCoastalWaste2026:
   type: misc
-  title: 'Unified Coastal Waste Dataset (UCWD): UAV Imagery with YOLO and COCO Annotations for Geospatial Analytics'
+  title: "Unified Coastal Waste Dataset (UCWD): UAV Imagery with YOLO and COCO Annotations for Geospatial Analytics"
   language: eng
   url:
     value: https://zenodo.org/records/20630252
@@ -551,11 +551,11 @@ kisantalAugmentationSmallObject2019:
     - Cho, Kyunghyun
 leePseudoLabelSimpleEfficient2013:
   type: article
-  title: 'Pseudo-Label : The Simple and Efficient Semi-Supervised Learning Method for Deep Neural Networks'
+  title: "Pseudo-Label : The Simple and Efficient Semi-Supervised Learning Method for Deep Neural Networks"
   url: https://www.researchgate.net/publication/280581078_Pseudo-Label_The_Simple_and_Efficient_Semi-Supervised_Learning_Method_for_Deep_Neural_Networks
   parent:
     type: periodical
-    title: 'ICML 2013 Workshop : Challenges in Representation Learning (WREPL)'
+    title: "ICML 2013 Workshop : Challenges in Representation Learning (WREPL)"
   date: 2013-07-10
   author:
     - Lee, Dong-Hyun
@@ -602,7 +602,7 @@ linFeaturePyramidNetworks2017:
     - Belongie, Serge
 linMicrosoftCOCOCommon2015:
   type: article
-  title: 'Microsoft COCO: Common Objects in Context'
+  title: "Microsoft COCO: Common Objects in Context"
   url:
     value: http://arxiv.org/abs/1405.0312
     date: 2026-10-06
@@ -699,7 +699,7 @@ NVIDIAGeForceRTX2026:
   date: 2026-11-14
 obss2021sahi:
   type: repository
-  title: 'SAHI: A lightweight vision library for performing large scale object detection and instance segmentation'
+  title: "SAHI: A lightweight vision library for performing large scale object detection and instance segmentation"
   url: https://doi.org/10.5281/zenodo.5718950
   publisher: Zenodo
   date: 2021-11
@@ -794,7 +794,7 @@ radiosvobodaPriblizno1012Milyoniv2023:
   date: 2023-06-20
 redmonYouOnlyLook2016:
   type: article
-  title: 'You Only Look Once: Unified, Real-Time Object Detection'
+  title: "You Only Look Once: Unified, Real-Time Object Detection"
   language: en
   page-range: 779-788
   url:
@@ -816,7 +816,7 @@ redmonYouOnlyLook2016:
     - Farhadi, Ali
 renFasterRCNNRealTime2016:
   type: article
-  title: 'Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks'
+  title: "Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks"
   url:
     value: http://arxiv.org/abs/1506.01497v3
     date: 2026-10-06
@@ -833,7 +833,7 @@ renFasterRCNNRealTime2016:
     - Sun, Jian
 robinsonRFDETRNeuralArchitecture2026:
   type: article
-  title: 'RF-DETR: Neural Architecture Search for Real-Time Detection Transformers'
+  title: "RF-DETR: Neural Architecture Search for Real-Time Detection Transformers"
   url:
     value: http://arxiv.org/abs/2511.09554v2
     date: 2026-03-23
@@ -859,7 +859,7 @@ sanzharovMetodologiyaDetekciyiPlastikovih2026:
     date: 2026-11-18
   parent:
     type: proceedings
-    title: 'Обробка даних: моделі, методи та технології (ОДММТ-2026)'
+    title: "Обробка даних: моделі, методи та технології (ОДММТ-2026)"
     publisher:
       location: м. Київ, Україна
   date: 2026-05-29
@@ -883,11 +883,9 @@ sanzharovMetodologiyaDetekciyiPlastikovih2026a:
   date: 2026
   author:
     - Санжаров, Данііл
-  editor:
-    - Пурський, Олег
 sapkotaYOLO26KeyArchitectural2026:
   type: article
-  title: 'YOLO26: Key Architectural Enhancements and Performance Benchmarking for Real-Time Object Detection'
+  title: "YOLO26: Key Architectural Enhancements and Performance Benchmarking for Real-Time Object Detection"
   url:
     value: http://arxiv.org/abs/2509.25164v5
     date: 2026-03-23
@@ -904,7 +902,7 @@ sapkotaYOLO26KeyArchitectural2026:
     - Karkee, Manoj
 shehzadiSemiSupervisedObjectDetection2026a:
   type: article
-  title: 'Semi-Supervised Object Detection: A Survey on Progress from CNN to Transformer'
+  title: "Semi-Supervised Object Detection: A Survey on Progress from CNN to Transformer"
   volume: 26
   issue: 1
   page-range: 310
@@ -918,7 +916,7 @@ shehzadiSemiSupervisedObjectDetection2026a:
   serial-number:
     doi: 10.3390/s26010310
     issn: 1424-8220
-    pmid: '41516746'
+    pmid: "41516746"
     pmcid: PMC12788260
   author:
     - Shehzadi, Tahira
@@ -947,7 +945,7 @@ sohnSimpleSemiSupervisedLearning2020:
     - Pfister, Tomas
 strokalMoreRiverPollution2023:
   type: article
-  title: 'More river pollution from untreated urban waste due to the Russian-Ukrainian war: a perspective view'
+  title: "More river pollution from untreated urban waste due to the Russian-Ukrainian war: a perspective view"
   language: en
   volume: 20
   issue: 1
@@ -978,7 +976,7 @@ summerForeign2023:
     - summer
 sumonFloatingWasteDetection2026:
   type: article
-  title: 'Floating waste detection using deep learning: a comparative study of YOLO, RT-DETR, and faster R-CNN'
+  title: "Floating waste detection using deep learning: a comparative study of YOLO, RT-DETR, and faster R-CNN"
   language: en
   volume: 38
   issue: 8
@@ -1006,7 +1004,7 @@ sumonFloatingWasteDetection2026:
     - Kunju, Ali K. Ansaruddin
 tarvainenMeanTeachersAre2017:
   type: article
-  title: 'Mean teachers are better role models: Weight-averaged consistency targets improve semi-supervised deep learning results'
+  title: "Mean teachers are better role models: Weight-averaged consistency targets improve semi-supervised deep learning results"
   volume: 30
   url:
     value: https://proceedings.neurips.cc/paper/2017/hash/68053af2923e00204c3ca7c6a3150cf7-Abstract.html
@@ -1020,7 +1018,7 @@ tarvainenMeanTeachersAre2017:
     - Valpola, Harri
 tripathiContextMattersRefining2016:
   type: article
-  title: 'Context Matters: Refining Object Detection in Video with Recurrent Neural Networks'
+  title: "Context Matters: Refining Object Detection in Video with Recurrent Neural Networks"
   url:
     value: http://arxiv.org/abs/1607.04648v2
     date: 2026-06-18
@@ -1037,7 +1035,7 @@ tripathiContextMattersRefining2016:
     - Nguyen, Truong
 unepAgeWasteTurning2024:
   type: book
-  title: 'Beyond an age of waste: turning rubbish into a resource'
+  title: "Beyond an age of waste: turning rubbish into a resource"
   language: en
   url:
     value: https://wedocs.unep.org/20.500.11822/44939
@@ -1136,7 +1134,7 @@ wangWaterPollution2022:
     - Wang, Yuelei
 wangYOLOv10RealTimeEndtoEnd2024:
   type: article
-  title: 'YOLOv10: Real-Time End-to-End Object Detection'
+  title: "YOLOv10: Real-Time End-to-End Object Detection"
   url:
     value: http://arxiv.org/abs/2405.14458
     date: 2026-10-06
@@ -1156,7 +1154,7 @@ wangYOLOv10RealTimeEndtoEnd2024:
     - Ding, Guiguang
 wooCBAMConvolutionalBlock2018:
   type: article
-  title: 'CBAM: Convolutional Block Attention Module'
+  title: "CBAM: Convolutional Block Attention Module"
   url:
     value: http://arxiv.org/abs/1807.06521
     date: 2026-10-06
@@ -1191,7 +1189,7 @@ xieSelftrainingNoisyStudent2019:
     - Le, Quoc V.
 xuEfficientTeacherSemiSupervised2023:
   type: article
-  title: 'Efficient Teacher: Semi-Supervised Object Detection for YOLOv5'
+  title: "Efficient Teacher: Semi-Supervised Object Detection for YOLOv5"
   url:
     value: http://arxiv.org/abs/2302.07577
     date: 2026-10-09
@@ -1228,7 +1226,7 @@ yangInteractiveSelfTrainingMean2021:
     - Zhang, Lei
 yarahmadiMicroplasticsEnvironmentalEffects2024:
   type: article
-  title: 'Microplastics and environmental effects: investigating the effects of microplastics on aquatic habitats and their impact on human health'
+  title: "Microplastics and environmental effects: investigating the effects of microplastics on aquatic habitats and their impact on human health"
   volume: 12
   page-range: 1411389
   url:
@@ -1241,7 +1239,7 @@ yarahmadiMicroplasticsEnvironmentalEffects2024:
   serial-number:
     doi: 10.3389/fpubh.2024.1411389
     issn: 2296-2565
-    pmid: '38912266'
+    pmid: "38912266"
     pmcid: PMC11191580
   author:
     - Yarahmadi, Aref
@@ -1320,7 +1318,7 @@ zhangRiverFloatingObject2025:
   serial-number:
     doi: 10.1038/s41598-025-93659-1
     issn: 2045-2322
-    pmid: '40091136'
+    pmid: "40091136"
     pmcid: PMC11911429
   author:
     - Zhang, Chong
@@ -1329,7 +1327,7 @@ zhangRiverFloatingObject2025:
     - Wu, Shouluan
 zhangS4ODSemiSupervisedLearning2022:
   type: article
-  title: 'S4OD: Semi-Supervised learning for Single-Stage Object Detection'
+  title: "S4OD: Semi-Supervised learning for Single-Stage Object Detection"
   language: en
   url:
     value: https://arxiv.org/abs/2204.04492
@@ -1353,7 +1351,7 @@ zhangS4ODSemiSupervisedLearning2022:
     - Zhang, Guoshan
 zhangSemiDETRSemiSupervisedObject2023:
   type: article
-  title: 'Semi-DETR: Semi-Supervised Object Detection with Detection Transformers'
+  title: "Semi-DETR: Semi-Supervised Object Detection with Detection Transformers"
   url:
     value: http://arxiv.org/abs/2307.08095
     date: 2026-06-18
@@ -1396,7 +1394,7 @@ zhaoDETRsBeatYOLOs2024:
     - Chen, Jie
 zhuDeformableDETRDeformable2021:
   type: article
-  title: 'Deformable DETR: Deformable Transformers for End-to-End Object Detection'
+  title: "Deformable DETR: Deformable Transformers for End-to-End Object Detection"
   url:
     value: http://arxiv.org/abs/2010.04159
     date: 2026-10-06
